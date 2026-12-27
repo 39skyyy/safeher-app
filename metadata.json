@@ -1,0 +1,6 @@
+{
+  "name": "SafeHer 安心同行",
+  "description": "協助日常夜間步行安心的互動應用程式，整合安全地圖、匿名回報、情境模擬、安全指南與環境安全數據中心。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

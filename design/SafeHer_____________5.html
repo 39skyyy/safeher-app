@@ -1,0 +1,248 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeHer 安心同行 — 安全指南</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0efddf9e6cf6cc9c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#3E496B',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#DBE1FF',
+        'on-primary-container': '#0E1A39',
+        'secondary': '#65597B',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBDCFF',
+        'on-secondary-container': '#201634',
+        'tertiary': '#57483A',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#F5DECD',
+        'on-tertiary-container': '#25190F',
+        'mint-soft': '#EEF0FF',
+        'lavender-soft': '#F7EDFF',
+        'sunny-soft': '#F5DECD',
+        'blush-soft': '#F6E8E8',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#F9F9FF',
+        'on-background': '#181C22',
+        'surface': '#F9F9FF',
+        'surface-dim': '#D8DAE3',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F3FD',
+        'surface-container': '#ECEDF7',
+        'surface-container-high': '#E6E8F1',
+        'surface-container-highest': '#E0E2EB',
+        'on-surface': '#181C22',
+        'surface-variant': '#E2E2EB',
+        'on-surface-variant': '#45464E',
+        'outline': '#76767F',
+        'outline-variant': '#C6C6CF',
+        'inverse-surface': '#2D3037',
+        'inverse-on-surface': '#EEF0FA',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Noto Sans TC"', 'sans-serif'],
+        'headline': ['"Noto Sans TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-surface flex flex-col pb-gutter-xl">
+
+    <!-- Contextual Header (Task Flow: back button, title, badge) -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <!-- COMPONENT: button-icon -->
+        <a href="../home/SafeHerHome.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="返回首頁" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-bright text-on-surface border border-outline-variant/50 shadow-sm transition duration-state-change ease-state-change hover:bg-mint-soft active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        </a>
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">安全指南</h1>
+      </div>
+
+      <!-- COMPONENT: badge-status -->
+      <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">共同守護</span>
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-page-margin flex flex-col gap-gutter-lg">
+
+      <!-- Intro Banner with Morandi Illustration -->
+      <section aria-label="旁觀者指南介紹">
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full rounded-xl bg-surface-bright border border-outline-variant/40 overflow-hidden shadow-sm flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQc6LxpuAEsPPUzpY2tsUUssH1QfoavjcjykCsfCPxvWYzXm-4olkwn8j_9VVkiDu7K7JNaBv0sfaQV3sfyHfMvrSElI82myq4RJpVOx1li0fk0sEOKWTKg4RJ1zkVIQye49ddDs22piNuS5e7X5NXn2ZvtEfDeb5uEkdYKu6ZnbUeZmZB5tEdzmnBlzIJtKc6ct3wQZ5GgIobAPJj90Uqg2Y7LhWEwvjQOCEkI52Ustsp7Fx8CxVZ" alt="兩位女性在街道上溫暖互動互相陪伴的插畫" class="w-full h-40 object-cover" data-stitch-original-src="de45943f34e6e287===../../images/guide_bystander.jpg">
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">旁觀者介入 4 原則</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              在確保自身安全的前提下，透過溫和且機警的行動，為需要幫助的夥伴創造脫身空間。
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <!-- 4 Bystander Intervention Methods -->
+      <section aria-label="安全介入方法" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between px-gutter-xs">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">實用協助方式</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">點選查看示範話術</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <button type="button" onclick="selectTip(&#39;直接關心・自然搭話&#39;, &#39;「請問這班公車有到捷運站嗎？」或「好久不見，我們一起走吧！」用日常對話自然切入，幫對方拉開與騷擾者的距離。&#39;)" class="guide-card w-full text-left rounded-xl bg-primary-container border-2 border-primary p-gutter-md flex items-start gap-gutter-md transition duration-state-change ease-state-change active:scale-95">
+            <span class="w-10 h-10 rounded-md bg-surface-bright text-primary inline-flex items-center justify-center shrink-0 shadow-sm">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">forum</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-primary-container">分散注意力</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">假裝問路或認出熟人，自然打斷當下緊繃情境。</p>
+            </div>
+          </button>
+
+          <button type="button" onclick="selectTip(&#39;直接介入・確認需求&#39;, &#39;走近當事人並保持平和語氣詢問：「你還好嗎？需要我陪你走到前面嗎？」將注意力放在受助者而非對方身上。&#39;)" class="guide-card w-full text-left rounded-xl bg-surface-bright border border-outline-variant/50 p-gutter-md flex items-start gap-gutter-md transition duration-state-change ease-state-change hover:bg-mint-soft active:scale-95">
+            <span class="w-10 h-10 rounded-md bg-lavender-soft text-secondary inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">volunteer_activism</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">直接陪伴</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">主動靠近詢問是否需要同行或協助離開現場。</p>
+            </div>
+          </button>
+
+          <button type="button" onclick="selectTip(&#39;尋求外援・串聯現場人員&#39;, &#39;立即通知車長、站務人員、超商店員或保全協助，必要時撥打 110 或 113，讓專業人力接手處理。&#39;)" class="guide-card w-full text-left rounded-xl bg-surface-bright border border-outline-variant/50 p-gutter-md flex items-start gap-gutter-md transition duration-state-change ease-state-change hover:bg-mint-soft active:scale-95">
+            <span class="w-10 h-10 rounded-md bg-mint-soft text-primary inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">support_agent</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">尋求協助</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">聯繫站務人員、店家或警政單位共同處理。</p>
+            </div>
+          </button>
+
+          <button type="button" onclick="selectTip(&#39;記錄證據・尊重當事人意願&#39;, &#39;在安全距離下紀錄時間、地點與車廂編號，事後詢問當事人是否需要影像佐證，切勿未經同意公開散布畫面。&#39;)" class="guide-card w-full text-left rounded-xl bg-surface-bright border border-outline-variant/50 p-gutter-md flex items-start gap-gutter-md transition duration-state-change ease-state-change hover:bg-mint-soft active:scale-95">
+            <span class="w-10 h-10 rounded-md bg-blush-soft text-error inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">fact_check</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">記錄證據</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">記下時間地點與特徵，提供當事人後續報案參考。</p>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Phrase Highlight Card -->
+      <section aria-label="示範話術">
+        <article class="rounded-xl bg-sunny-soft border border-outline-variant/40 p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-on-tertiary-container" aria-hidden="true">chat_bubble</span>
+            <span id="tip-title" data-design-text-token="title-md" class="font-title text-title-md text-on-tertiary-container">直接關心・自然搭話</span>
+          </div>
+          <p id="tip-body" data-design-text-token="body-md" class="font-body text-body-md text-on-tertiary-container text-pretty">
+            「請問這班公車有到捷運站嗎？」或「好久不見，我們一起走吧！」用日常對話自然切入，幫對方拉開與騷擾者的距離。
+          </p>
+        </article>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    function selectTip(title, body) {
+      var cards = document.querySelectorAll('.guide-card');
+      cards.forEach(function(el) {
+        el.classList.remove('bg-primary-container', 'border-2', 'border-primary');
+        el.classList.add('bg-surface-bright', 'border', 'border-outline-variant/50');
+      });
+      event.currentTarget.classList.remove('bg-surface-bright', 'border', 'border-outline-variant/50');
+      event.currentTarget.classList.add('bg-primary-container', 'border-2', 'border-primary');
+
+      var t = document.getElementById('tip-title');
+      var b = document.getElementById('tip-body');
+      if (t && b) {
+        t.textContent = title;
+        b.textContent = body;
+      }
+    }
+  </script>
+
+
+</body></html>

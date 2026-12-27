@@ -1,0 +1,373 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeHer 安心同行 — 首頁總覽</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0efddf9e6cf6cc9c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#3E496B',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#DBE1FF',
+        'on-primary-container': '#0E1A39',
+        'secondary': '#65597B',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBDCFF',
+        'on-secondary-container': '#201634',
+        'tertiary': '#57483A',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#F5DECD',
+        'on-tertiary-container': '#25190F',
+        'mint-soft': '#EEF0FF',
+        'lavender-soft': '#F7EDFF',
+        'sunny-soft': '#F5DECD',
+        'blush-soft': '#F6E8E8',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#F9F9FF',
+        'on-background': '#181C22',
+        'surface': '#F9F9FF',
+        'surface-dim': '#D8DAE3',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F3FD',
+        'surface-container': '#ECEDF7',
+        'surface-container-high': '#E6E8F1',
+        'surface-container-highest': '#E0E2EB',
+        'on-surface': '#181C22',
+        'surface-variant': '#E2E2EB',
+        'on-surface-variant': '#45464E',
+        'outline': '#76767F',
+        'outline-variant': '#C6C6CF',
+        'inverse-surface': '#2D3037',
+        'inverse-on-surface': '#EEF0FA',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Noto Sans TC"', 'sans-serif'],
+        'headline': ['"Noto Sans TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-surface flex flex-col relative pb-4">
+
+    <!-- Top Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-sm flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded-full bg-secondary-container text-secondary flex items-center justify-center shadow-sm">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">shield_person</span>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface leading-tight">SafeHer</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">安心同行</span>
+        </div>
+      </div>
+
+      <div class="relative">
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="開啟通知（2則未讀）" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-bright text-on-surface border border-outline-variant/50 shadow-sm transition duration-state-change ease-state-change hover:bg-mint-soft active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+        </button>
+        <!-- COMPONENT: badge-numeric -->
+        <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-5 h-5 px-gutter-xs rounded-full bg-error text-on-error tabular-nums shadow-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">2</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-page-margin flex flex-col gap-gutter-xl">
+
+      <!-- Editorial Pastel Hero Banner (kazokuto.jp inspired) -->
+      <section aria-label="安心同行理念" class="relative rounded-xl bg-surface-bright border border-outline-variant/40 overflow-hidden shadow-sm">
+        <div class="relative z-10 p-gutter-lg pr-32 flex flex-col gap-gutter-sm min-h-40 justify-center">
+          <span data-design-text-token="label-sm" class="inline-flex self-start items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-primary font-label text-label-sm">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">wb_sunny</span>
+            今日周邊照明良好
+          </span>
+          <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface text-balance">
+            讓每一段路，都能安心前行。
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            探索環境，掌握資訊，讓安全成為日常。
+          </p>
+        </div>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAcOID6XNEoQnFNCXWm3PT-izv520X4GYB7kM-_UvQmlvJas5ZeRi33wezPjsRAk0xR7AkYOfTvyGSW-rtTbC0PZmd2ui8G_MBXJiXMayiKOXqdgXNf1bbZzJGO3GKhiC3VUEAxMWjnpRnbXJfYQsgMAravU2xiIRKQg5YNEeSBIXj-z0GUlA1_Fgi6n0aIJhPC0f9aUodjE__4JhrLXQZtIpNu71y2lIaeRm1ts7oNN_XcOHg793nQ-w" alt="女性在柔和粉彩城市步道安心前行的插畫" class="absolute right-0 bottom-0 top-0 w-44 h-full object-cover object-right pointer-events-none opacity-95" data-stitch-original-src="56dd17a87308bf6c===../../images/hero_walk_pastel.jpg">
+      </section>
+
+      <!-- Destination Searchbar -->
+      <section aria-label="搜尋目的地">
+        <!-- COMPONENT: searchbar-standard -->
+        <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="event.preventDefault(); var q = document.getElementById(&#39;home-search-input&#39;).value.trim() || &#39;捷運忠孝復興站&#39;; window.open(&#39;https://www.google.com/maps/search/?api=1&amp;query=&#39; + encodeURIComponent(q), &#39;_blank&#39;, &#39;noopener,noreferrer&#39;);" class="w-full flex items-center gap-gutter-sm rounded-full bg-surface-bright border border-outline-variant/60 px-gutter-lg py-gutter-sm shadow-sm focus-within:ring-2 focus-within:ring-primary">
+          <button type="submit" aria-label="搜尋地點" class="inline-flex items-center justify-center text-primary shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </button>
+          <input id="home-search-input" type="search" aria-label="搜尋地點或目的地" placeholder="搜尋地點或目的地" class="w-full border-0 bg-transparent p-0 font-body text-body-md text-on-surface placeholder:text-outline focus:ring-0">
+        </form>
+      </section>
+
+      <!-- Live Safety Map Preview Card -->
+      <section aria-label="即時安全地圖預覽">
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full rounded-xl bg-surface-bright border border-outline-variant/40 p-gutter-md shadow-sm flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm px-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">周邊安全動態</h2>
+              <!-- COMPONENT: badge-status -->
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">即時更新</span>
+              </span>
+            </div>
+            <a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs text-primary font-label text-label-sm hover:underline">
+              <span data-design-text-token="label-sm">Google 地圖</span>
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">open_in_new</span>
+            </a>
+          </header>
+
+          <!-- Interactive Map Canvas -->
+          <div class="relative w-full h-44 rounded-lg overflow-hidden border border-outline-variant/40 bg-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_z8xlSYZW_QViRIr69T_gO2Acb82NAZ9C0XCF5z_ELQWCgxu39dH-J0RoR9MQBoiqHanfrCxamBfCCAr_wH5tkJtzDSOgABwnj2ON5tlFWKka1xY9bApM5ZwojexvvZ0ajV7rFt1pQt2kZWzFWu5H33R3j208CU-0J3UiHsgVNTPjmB8DyMBLVvHUBJ-VOZ-9NCb-KzHo0HxIycZU3b5ZUTog0HxzTolz8cHjwASsiOEDFQ9s9mOc" alt="周邊街區安全地圖" class="w-full h-full object-cover" data-stitch-original-src="6b2113b9dbefe971===../../images/safety_map_base.jpg">
+
+            <!-- User Location Pin -->
+            <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center">
+              <span class="w-8 h-8 rounded-full bg-primary-container/80 flex items-center justify-center">
+                <span class="w-4 h-4 rounded-full bg-primary border-2 border-surface-bright shadow-sm"></span>
+              </span>
+            </div>
+
+            <!-- Safe CCTV / Well-lit Pin 1 -->
+            <button type="button" onclick="selectMapPin(&#39;此處設有監視器與明亮路燈&#39;, &#39;5分鐘前確認&#39;)" aria-label="安全據點：照明充足" class="absolute left-8 top-8 w-8 h-8 rounded-full bg-secondary text-on-secondary shadow-md flex items-center justify-center transition duration-state-change ease-state-change hover:scale-110">
+              <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">videocam</span>
+            </button>
+
+            <!-- Safe Spot Pin 2 -->
+            <button type="button" onclick="selectMapPin(&#39;便利商店 24H 安心庇護點&#39;, &#39;距離 120m&#39;)" aria-label="安心庇護點" class="absolute right-8 bottom-14 w-8 h-8 rounded-full bg-secondary text-on-secondary shadow-md flex items-center justify-center transition duration-state-change ease-state-change hover:scale-110">
+              <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">storefront</span>
+            </button>
+
+            <!-- Caution Pin -->
+            <button type="button" onclick="selectMapPin(&#39;巷弄路燈閃爍・照明不足&#39;, &#39;2小時前回報&#39;)" aria-label="安全提醒：照明不足" class="absolute right-14 top-7 w-8 h-8 rounded-full bg-error text-on-error shadow-md flex items-center justify-center transition duration-state-change ease-state-change hover:scale-110">
+              <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">priority_high</span>
+            </button>
+
+            <!-- Floating Callout Bubble -->
+            <div id="map-callout" class="absolute left-3 bottom-3 max-w-60 rounded-md bg-surface-bright/95 border border-outline-variant/50 px-gutter-md py-gutter-sm shadow-md flex items-center gap-gutter-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-error shrink-0"></span>
+              <div class="flex flex-col">
+                <span id="callout-title" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">照明不足</span>
+                <span id="callout-time" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">2小時前回報</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Map Pin List Link -->
+          <a href="../map-pins/MapPinsList.html" class="w-full rounded-lg bg-surface-container-low border border-outline-variant/40 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm transition duration-state-change ease-state-change hover:bg-mint-soft active:scale-95">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">pin_drop</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">查看 Google 地圖地點標記清單（5 處）</span>
+            </div>
+            <span class="material-symbols-outlined text-title-md text-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </a>
+        </article>
+      </section>
+
+      <!-- Quick Actions Row (4-column compact tiles matching SafeHer.png) -->
+      <section aria-label="核心功能入口" class="flex flex-col gap-gutter-sm">
+        <div class="grid grid-cols-4 gap-gutter-sm items-stretch">
+          <!-- 1. Safety Map -->
+          <a href="../safety-map/SafetyMap.html" class="h-full rounded-lg bg-surface-bright border border-outline-variant/40 px-gutter-xs py-gutter-md shadow-sm flex flex-col items-center justify-center gap-gutter-sm text-center transition duration-state-change ease-state-change hover:bg-mint-soft active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="w-11 h-11 rounded-md bg-lavender-soft text-secondary inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">location_on</span>
+            </span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">安全地圖</span>
+          </a>
+
+          <!-- 2. Anonymous Report -->
+          <a href="../anonymous-report/AnonymousReport.html" class="h-full rounded-lg bg-surface-bright border border-outline-variant/40 px-gutter-xs py-gutter-md shadow-sm flex flex-col items-center justify-center gap-gutter-sm text-center transition duration-state-change ease-state-change hover:bg-mint-soft active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="w-11 h-11 rounded-md bg-blush-soft text-error inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">campaign</span>
+            </span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">匿名回報</span>
+          </a>
+
+          <!-- 3. Scenario Simulation -->
+          <a href="../scenario-sim/ScenarioSimulation.html" class="h-full rounded-lg bg-surface-bright border border-outline-variant/40 px-gutter-xs py-gutter-md shadow-sm flex flex-col items-center justify-center gap-gutter-sm text-center transition duration-state-change ease-state-change hover:bg-mint-soft active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="w-11 h-11 rounded-md bg-mint-soft text-primary inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">psychology_alt</span>
+            </span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">情境模擬</span>
+          </a>
+
+          <!-- 4. Safety & Bystander Guide -->
+          <a href="../safety-guide/SafetyGuide.html" class="h-full rounded-lg bg-surface-bright border border-outline-variant/40 px-gutter-xs py-gutter-md shadow-sm flex flex-col items-center justify-center gap-gutter-sm text-center transition duration-state-change ease-state-change hover:bg-mint-soft active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="w-11 h-11 rounded-md bg-sunny-soft text-on-tertiary-container inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">diversity_3</span>
+            </span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">安全指南</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Kazokuto-inspired Sunny "Pick up" Community Highlight -->
+      <section aria-label="精選社群通知">
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full rounded-xl bg-sunny-soft border border-outline-variant/30 p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-inverse-surface text-inverse-on-surface">Pick up</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-tertiary-container tabular-nums">15分鐘前</span>
+          </header>
+          <div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-tertiary-container mb-gutter-xs">捷運忠孝復興站 2號出口照明修復完成</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-tertiary-container text-pretty">
+              已有 12 位夥伴確認該路段夜間能見度良好，可安心步行返家。
+            </p>
+          </div>
+          <footer class="flex items-center justify-end">
+            <a href="../safety-map/SafetyMap.html" class="inline-flex items-center gap-gutter-xs rounded-full bg-surface-bright text-on-surface px-gutter-lg py-gutter-sm shadow-sm transition duration-state-change ease-state-change hover:opacity-90 active:scale-95">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">查看安心路線</span>
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Safety Data Center Banner -->
+      <section aria-label="安全數據中心">
+        <!-- COMPONENT: card-interactive-2 -->
+        <div role="button" tabindex="0" onclick="location.href=&#39;../data-center/DataCenter.html&#39;" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full rounded-xl bg-surface-bright border border-outline-variant/40 p-gutter-lg shadow-sm flex items-center justify-between gap-gutter-md transition duration-state-change ease-state-change hover:bg-mint-soft active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary cursor-pointer">
+          <div class="flex items-center gap-gutter-md">
+            <span class="w-11 h-11 rounded-full bg-lavender-soft text-secondary inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">bar_chart</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">安全數據中心</h3>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">查看熱點地圖與統計分析</p>
+            </div>
+          </div>
+          <span class="material-symbols-outlined text-outline" aria-hidden="true">chevron_right</span>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Floating Pill Bottom Navigation (kazokuto.jp pill nav spirit + SafeHer 5-slot nav) -->
+    <nav aria-label="主要導覽" class="mx-auto w-[calc(100%-32px)] max-w-md mt-auto pt-gutter-xl pb-gutter-md">
+      <div class="rounded-full bg-surface-bright border border-outline-variant/50 shadow-lg px-gutter-md py-gutter-sm flex items-center justify-around">
+        <a href="../home/SafeHerHome.html" aria-current="page" class="flex flex-col items-center gap-gutter-xs text-primary px-gutter-sm py-gutter-xs">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">首頁</span>
+        </a>
+
+        <a href="../safety-map/SafetyMap.html" class="flex flex-col items-center gap-gutter-xs text-on-surface-variant hover:text-primary px-gutter-sm py-gutter-xs transition duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">map</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">地圖</span>
+        </a>
+
+        <!-- Center Quick Report CTA -->
+        <button type="button" aria-label="快速匿名回報" onclick="location.href=&#39;../anonymous-report/AnonymousReport.html&#39;" class="w-12 h-12 rounded-full bg-primary text-on-primary shadow-md flex items-center justify-center transition duration-state-change ease-state-change hover:opacity-90 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">add</span>
+        </button>
+
+        <a href="../learn/LearnHub.html" class="flex flex-col items-center gap-gutter-xs text-on-surface-variant hover:text-primary px-gutter-sm py-gutter-xs transition duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu_book</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">學習</span>
+        </a>
+
+        <a href="../profile/Profile.html" class="flex flex-col items-center gap-gutter-xs text-on-surface-variant hover:text-primary px-gutter-sm py-gutter-xs transition duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">我的</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    function selectMapPin(title, time) {
+      var titleEl = document.getElementById('callout-title');
+      var timeEl = document.getElementById('callout-time');
+      if (titleEl && timeEl) {
+        titleEl.textContent = title;
+        timeEl.textContent = time;
+      }
+    }
+  </script>
+
+
+</body></html>

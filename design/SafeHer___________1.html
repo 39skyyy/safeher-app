@@ -1,0 +1,327 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeHer 安心同行 — 我的</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0efddf9e6cf6cc9c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#3E496B',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#DBE1FF',
+        'on-primary-container': '#0E1A39',
+        'secondary': '#65597B',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBDCFF',
+        'on-secondary-container': '#201634',
+        'tertiary': '#57483A',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#F5DECD',
+        'on-tertiary-container': '#25190F',
+        'mint-soft': '#EEF0FF',
+        'lavender-soft': '#F7EDFF',
+        'sunny-soft': '#F5DECD',
+        'blush-soft': '#F6E8E8',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#F9F9FF',
+        'on-background': '#181C22',
+        'surface': '#F9F9FF',
+        'surface-dim': '#D8DAE3',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F3FD',
+        'surface-container': '#ECEDF7',
+        'surface-container-high': '#E6E8F1',
+        'surface-container-highest': '#E0E2EB',
+        'on-surface': '#181C22',
+        'surface-variant': '#E2E2EB',
+        'on-surface-variant': '#45464E',
+        'outline': '#76767F',
+        'outline-variant': '#C6C6CF',
+        'inverse-surface': '#2D3037',
+        'inverse-on-surface': '#EEF0FA',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Noto Sans TC"', 'sans-serif'],
+        'headline': ['"Noto Sans TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-surface flex flex-col relative pb-4">
+
+    <!-- Top Header (matches SafeHerHome.html verbatim) -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-sm flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded-full bg-secondary-container text-secondary flex items-center justify-center shadow-sm">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">shield_person</span>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface leading-tight">SafeHer</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">安心同行</span>
+        </div>
+      </div>
+
+      <div class="relative">
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="開啟通知（2則未讀）" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-bright text-on-surface border border-outline-variant/50 shadow-sm transition duration-state-change ease-state-change hover:bg-mint-soft active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+        </button>
+        <!-- COMPONENT: badge-numeric -->
+        <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-5 h-5 px-gutter-xs rounded-full bg-error text-on-error tabular-nums shadow-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">2</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-page-margin flex flex-col gap-gutter-lg pt-gutter-sm">
+
+      <!-- User Identity Card -->
+      <section aria-label="個人資料">
+        <article class="rounded-xl bg-surface-bright border border-outline-variant/40 p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-14 h-14 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shadow-sm shrink-0">
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md">安</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">林小安</h1>
+                  <!-- COMPONENT: badge-status -->
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">守護夥伴</span>
+                  </span>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums">已同行守護 128 天</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-variant/40">
+            <div class="rounded-lg bg-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">匿名回報貢獻</span>
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-primary tabular-nums">8 次</span>
+            </div>
+            <div class="rounded-lg bg-lavender-soft p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">完成情境練習</span>
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-secondary tabular-nums">3 單元</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Emergency Contacts & Live Location -->
+      <section aria-label="緊急聯絡人與即時分享" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between px-gutter-xs">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">緊急聯絡人</h2>
+          <button type="button" class="inline-flex items-center gap-gutter-xs text-primary font-label text-label-sm hover:underline">
+            <span data-design-text-token="label-sm">管理聯絡人</span>
+          </button>
+        </div>
+
+        <article class="rounded-xl bg-sunny-soft border border-outline-variant/40 p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-10 h-10 rounded-full bg-surface-bright text-primary inline-flex items-center justify-center shrink-0 shadow-sm">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">share_location</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-tertiary-container">夜間返家自動分享位置</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-tertiary-container">已設定 2 位信任聯絡人：媽媽、小晴</span>
+              </div>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-label="切換夜間返家自動分享位置" onclick="toggleSwitch(this)" class="w-12 h-7 rounded-full bg-primary p-gutter-xs flex items-center justify-end transition duration-state-change ease-state-change shrink-0">
+              <span class="w-5 h-5 rounded-full bg-surface-bright shadow-sm"></span>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- My Saved Routes & Reports -->
+      <section aria-label="我的安心紀錄" class="flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface px-gutter-xs">我的安心紀錄</h2>
+
+        <div class="rounded-xl bg-surface-bright border border-outline-variant/40 shadow-sm divide-y divide-outline-variant/40">
+          <a href="../safety-map/SafetyMap.html" class="p-gutter-md flex items-center justify-between gap-gutter-md hover:bg-mint-soft transition duration-state-change ease-state-change rounded-t-xl">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-10 h-10 rounded-full bg-mint-soft text-primary inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">route</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">常用安心路線</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">忠孝復興站 → 家 等 2 條路線</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </a>
+
+          <a href="../anonymous-report/AnonymousReport.html" class="p-gutter-md flex items-center justify-between gap-gutter-md hover:bg-mint-soft transition duration-state-change ease-state-change rounded-b-xl">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-10 h-10 rounded-full bg-lavender-soft text-secondary inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">campaign</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">我的匿名回報紀錄</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">僅本人可見，已保護身分隱私</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Notification & Safety Preferences -->
+      <section aria-label="安全偏好設定" class="flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface px-gutter-xs">偏好與通知設定</h2>
+
+        <div class="rounded-xl bg-surface-bright border border-outline-variant/40 shadow-sm divide-y divide-outline-variant/40">
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">熱點接近提醒</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">步行經過照明不足路段時震動提示</span>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-label="切換熱點接近提醒" onclick="toggleSwitch(this)" class="w-12 h-7 rounded-full bg-primary p-gutter-xs flex items-center justify-end transition duration-state-change ease-state-change shrink-0">
+              <span class="w-5 h-5 rounded-full bg-surface-bright shadow-sm"></span>
+            </button>
+          </div>
+
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">附近新回報推播</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">生活圈 1 公里內新增安全通報時通知</span>
+            </div>
+            <button type="button" role="switch" aria-checked="false" aria-label="切換附近新回報推播" onclick="toggleSwitch(this)" class="w-12 h-7 rounded-full bg-surface-container-highest p-gutter-xs flex items-center justify-start transition duration-state-change ease-state-change shrink-0">
+              <span class="w-5 h-5 rounded-full bg-surface-bright shadow-sm"></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Floating Pill Bottom Navigation (matches SafeHerHome.html verbatim, active tab = 我的) -->
+    <nav aria-label="主要導覽" class="mx-auto w-[calc(100%-32px)] max-w-md mt-auto pt-gutter-xl pb-gutter-md">
+      <div class="rounded-full bg-surface-bright border border-outline-variant/50 shadow-lg px-gutter-md py-gutter-sm flex items-center justify-around">
+        <a href="../home/SafeHerHome.html" class="flex flex-col items-center gap-gutter-xs text-on-surface-variant hover:text-primary px-gutter-sm py-gutter-xs transition duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">首頁</span>
+        </a>
+
+        <a href="../safety-map/SafetyMap.html" class="flex flex-col items-center gap-gutter-xs text-on-surface-variant hover:text-primary px-gutter-sm py-gutter-xs transition duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">map</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">地圖</span>
+        </a>
+
+        <!-- Center Quick Report CTA -->
+        <button type="button" aria-label="快速匿名回報" onclick="location.href=&#39;../anonymous-report/AnonymousReport.html&#39;" class="w-12 h-12 rounded-full bg-primary text-on-primary shadow-md flex items-center justify-center transition duration-state-change ease-state-change hover:opacity-90 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">add</span>
+        </button>
+
+        <a href="../learn/LearnHub.html" class="flex flex-col items-center gap-gutter-xs text-on-surface-variant hover:text-primary px-gutter-sm py-gutter-xs transition duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu_book</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">學習</span>
+        </a>
+
+        <a href="../profile/Profile.html" aria-current="page" class="flex flex-col items-center gap-gutter-xs text-primary px-gutter-sm py-gutter-xs">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">我的</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    function toggleSwitch(btn) {
+      var checked = btn.getAttribute('aria-checked') === 'true';
+      if (checked) {
+        btn.setAttribute('aria-checked', 'false');
+        btn.classList.remove('bg-primary', 'justify-end');
+        btn.classList.add('bg-surface-container-highest', 'justify-start');
+      } else {
+        btn.setAttribute('aria-checked', 'true');
+        btn.classList.remove('bg-surface-container-highest', 'justify-start');
+        btn.classList.add('bg-primary', 'justify-end');
+      }
+    }
+  </script>
+
+
+</body></html>
